@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Kadumanga: Kerala mango pickle</title>
+<meta name="claude:search" content="Homepage for Kadumanga, a Kerala raw mango pickle brand. A jar hero, a scroll-driven six-step animation showing how the pickle is made, four jar flavours, a short ingredient list and an email signup. Chilli red, leaf green and gold; similar to an artisan food brand site.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#FFF4DC;--ink:#2B1D14;--soft:#6a5846;--red:#C8452D;--leaf:#1F4D3A;--gold:#E9A91A;--card:#fff;
+--serif:Georgia,"Times New Roman",serif;--sans:"Trebuchet MS","Segoe UI",system-ui,sans-serif;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1E1410;--ink:#FFF4DC;--soft:#cdbb9c;--card:#2c1f18;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#1E1410;--ink:#FFF4DC;--soft:#cdbb9c;--card:#2c1f18;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.05rem/1.6 var(--sans)}
+h1,h2{font-family:var(--serif);line-height:1.1;margin:0}
+.intro{min-height:80svh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:2rem 1.25rem}
+.intro h1{font-size:clamp(2.4rem,7vw,4.8rem);max-width:14ch;letter-spacing:-.01em}
+.intro p{color:var(--soft);max-width:40ch;margin:1rem 0 2rem}
+.hint{font-weight:700;color:var(--red)}
+#track{height:640vh;position:relative}
+.sticky{position:sticky;top:0;height:100svh;display:grid;grid-template-columns:minmax(260px,420px) 1fr;gap:2rem;align-items:center;max-width:1100px;margin:0 auto;padding:0 1.5rem}
+.txt .no{font-weight:700;color:var(--red);margin:0 0 .4rem}
+.txt h2{font-size:clamp(1.9rem,4vw,3rem);margin-bottom:.8rem}
+.txt p{color:var(--soft);margin:0;min-height:7.5em}
+.dots{display:flex;gap:.5rem;margin-top:1.4rem}
+.dots i{width:2.2rem;height:6px;border-radius:3px;background:rgba(120,100,80,.3);overflow:hidden;position:relative}
+.dots i b{position:absolute;inset:0;background:var(--red);transform:scaleX(0);transform-origin:left}
+svg.art{width:100%;height:auto;max-height:70svh}
+.sc{opacity:0;transition:opacity .35s}
+.sc.on{opacity:1}
+.recipe{max-width:760px;margin:0 auto;padding:4rem 1.25rem 5rem}
+.recipe h2{font-size:clamp(1.8rem,4vw,2.6rem);margin-bottom:1rem}
+.recipe ul{background:var(--card);border-radius:16px;padding:1.4rem 1.6rem 1.4rem 2.6rem;margin:0 0 1rem;border:2px solid var(--gold)}
+.recipe small{color:var(--soft)}
+@media (max-width:760px){.sticky{grid-template-columns:1fr;grid-template-rows:auto 1fr;gap:.5rem;align-content:center;padding-top:1rem}.txt p{min-height:6.5em;font-size:.98rem}.txt h2{font-size:1.7rem}svg.art{max-height:46svh}}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+:root{--chilli:#C8452D}
+nav.top{position:absolute;top:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:calc(1rem + env(safe-area-inset-top,0px)) 1.5rem 1rem;max-width:1100px;margin:0 auto}
+nav.top .logo{font:700 1.6rem var(--serif);text-decoration:none;color:var(--ink)}
+nav.top ul{display:flex;gap:1.5rem;list-style:none;margin:0;padding:0;font-size:.95rem}
+nav.top a{color:var(--ink);text-decoration:none}
+.hero2{position:relative;min-height:100svh;display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;max-width:1100px;margin:0 auto;padding:6rem 1.5rem 3rem}
+.hero2 h1{font-size:clamp(2.4rem,6vw,4.6rem);letter-spacing:-.01em}
+.hero2 h1 em{color:var(--chilli);font-style:italic}
+.hero2 p{color:var(--soft);max-width:38ch;margin:1rem 0 1.8rem}
+.cta{display:inline-block;background:var(--chilli);color:#fff;font-weight:700;padding:.85rem 1.7rem;border-radius:999px;text-decoration:none;border:2px solid var(--gold)}
+.hjar{width:100%;max-width:340px;height:auto;display:block;margin:0 auto;animation:fl 4s ease-in-out infinite}
+@keyframes fl{50%{transform:translateY(-12px) rotate(1deg)}}
+.jars{max-width:1100px;margin:0 auto;padding:5rem 1.25rem}
+.jars h2{font-size:clamp(2rem,4vw,3rem);margin-bottom:.5rem}
+.jgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.25rem;margin-top:3rem}
+.jc{background:var(--card);border:2px solid var(--gold);border-radius:20px;padding:1.2rem 1rem 1.4rem;text-align:center;opacity:0;transform:translateY(40px);transition:opacity .8s,transform .8s}
+.jc.in{opacity:1;transform:none}
+.jc svg{width:120px;height:auto;margin-bottom:.6rem}
+.jc h3{font:700 1.25rem var(--serif);margin:0 0 .3rem}.jc p{margin:0;color:var(--soft);font-size:.95rem}
+.why{max-width:1100px;margin:0 auto;padding:1rem 1.25rem 4rem;display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem}
+.why div{border-top:4px solid var(--chilli);padding-top:.8rem}.why h3{font:700 1.3rem var(--serif);margin:0 0 .3rem}.why p{margin:0;color:var(--soft)}
+footer.f{background:#2B1D14;color:#FFF4DC;padding:4rem 1.25rem 1.5rem}
+.fg{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr;gap:2rem}
+.fg h2{font:700 2.2rem var(--serif);margin:0 0 .4rem}.fg p{margin:0 0 1rem;color:#d9ccb0}
+.fg a{color:#FFF4DC}.fg ul{list-style:none;margin:0;padding:0;display:grid;gap:.5rem;align-content:start}
+.fg form{display:flex;gap:.5rem;flex-wrap:wrap}
+.fg input{flex:1 1 200px;padding:.8rem 1.1rem;border-radius:999px;border:2px solid var(--gold);font:inherit;background:#fff;color:#2B1D14}
+.fg button{background:var(--gold);color:#2B1D14;font:700 1rem var(--sans);border:0;border-radius:999px;padding:.8rem 1.4rem;cursor:pointer}
+.legal{max-width:1100px;margin:2rem auto 0;font-size:.9rem;color:#a99a80}
+@media (max-width:820px){.hero2{grid-template-columns:1fr;text-align:center;padding-top:5.5rem}.hero2 p{margin-left:auto;margin-right:auto}.hjar{max-width:220px}.jgrid{grid-template-columns:repeat(2,1fr)}.why,.fg{grid-template-columns:1fr}nav.top ul{display:none}}
+@media (max-width:480px){.jgrid{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){.hjar{animation:none}.jc{transition:none}}
+</style>
+</head>
+<body>
+<nav class="top" aria-label="Main"><a class="logo" href="#top">Kadumanga</a><ul><li><a href="#track">How it’s made</a></li><li><a href="#jars">Our jars</a></li><li><a href="#join">Join the list</a></li></ul></nav>
+<header class="hero2" id="top">
+  <div>
+    <h1>Kerala mango pickle, made <em>the slow way</em>.</h1>
+    <p>Raw green mangoes, sesame oil and a hot sun. Small batches, big flavour, packed in a jar.</p>
+    <a class="cta" href="#track">See how it’s made</a>
+  </div>
+  <svg class="hjar" viewBox="0 0 300 380" role="img" aria-label="A jar of Kadumanga mango pickle">
+    <rect x="50" y="92" width="200" height="250" rx="42" fill="#B7381E" stroke="#2B1D14" stroke-width="6"/>
+    <g fill="#BFD97A" stroke="#2B3A1A" stroke-width="3"><rect x="76" y="118" width="40" height="30" rx="5" transform="rotate(-12 96 133)"/><rect x="170" y="130" width="44" height="30" rx="5" transform="rotate(10 192 145)"/><rect x="92" y="300" width="42" height="28" rx="5" transform="rotate(8 113 314)"/><rect x="168" y="298" width="40" height="30" rx="5" transform="rotate(-9 188 313)"/></g>
+    <path d="M70 120 Q64 220 74 320" stroke="#fff" stroke-width="8" stroke-linecap="round" fill="none" opacity=".25"/>
+    <rect x="40" y="50" width="220" height="52" rx="12" fill="#1F4D3A" stroke="#2B1D14" stroke-width="6"/>
+    <path d="M52 70 H248" stroke="#E9A91A" stroke-width="3"/>
+    <rect x="78" y="168" width="144" height="116" rx="10" fill="#FFF4DC" stroke="#2B1D14" stroke-width="4"/>
+    <path d="M86 178 H214 M86 274 H214" stroke="#E9A91A" stroke-width="3"/>
+    <text x="150" y="217" text-anchor="middle" font-family="Georgia,serif" font-weight="700" font-size="25" fill="#1F4D3A">Kadumanga</text>
+    <text x="150" y="243" text-anchor="middle" font-family="'Trebuchet MS',sans-serif" font-size="14" fill="#C8452D">mango pickle</text>
+  </svg>
+</header>
+
+<section id="track">
+  <div class="sticky">
+    <div class="txt" aria-live="polite">
+      <p class="no" id="no">Step 1 of 6</p>
+      <h2 id="ti">Pick raw mangoes</h2>
+      <p id="de"></p>
+      <div class="dots" id="dots"></div>
+    </div>
+    <svg class="art" viewBox="0 0 800 500" role="img" aria-label="Animated illustration of the current pickle-making step">
+      <path d="M60 440 H740" stroke="#E9A91A" stroke-width="4" stroke-linecap="round"/>
+
+      <g class="sc" id="sc0">
+        <g id="m0"><ellipse rx="34" ry="44" fill="#8DBB4E" stroke="#2B3A1A" stroke-width="4"/><path d="M0 -44 q4 -14 22 -16 q-2 14 -22 16" fill="#3E7A2B" stroke="#2B3A1A" stroke-width="3"/></g>
+        <g id="m1"><ellipse rx="34" ry="44" fill="#9CC75B" stroke="#2B3A1A" stroke-width="4"/><path d="M0 -44 q4 -14 22 -16 q-2 14 -22 16" fill="#3E7A2B" stroke="#2B3A1A" stroke-width="3"/></g>
+        <g id="m2"><ellipse rx="34" ry="44" fill="#86B347" stroke="#2B3A1A" stroke-width="4"/><path d="M0 -44 q4 -14 22 -16 q-2 14 -22 16" fill="#3E7A2B" stroke="#2B3A1A" stroke-width="3"/></g>
+        <path d="M285 372 H515 L492 442 H308 Z" fill="#B07A3F" stroke="#5a3a14" stroke-width="5" stroke-linejoin="round"/>
+        <path d="M296 400 H504 M302 420 H498" stroke="#5a3a14" stroke-width="3" opacity=".6"/>
+      </g>
+
+      <g class="sc" id="sc1">
+        <rect x="240" y="406" width="320" height="24" rx="6" fill="#C79A5B" stroke="#5a3a14" stroke-width="4"/>
+        <ellipse id="cm" cx="400" cy="352" rx="42" ry="52" fill="#9CC75B" stroke="#2B3A1A" stroke-width="4"/>
+        <g id="cubes"></g>
+        <g id="knife"><rect x="362" y="262" width="76" height="140" rx="4" fill="#D7DCE0" stroke="#2B1D14" stroke-width="4"/><rect x="392" y="176" width="16" height="86" rx="6" fill="#6B4A1E" stroke="#2B1D14" stroke-width="4"/></g>
+      </g>
+
+      <g class="sc" id="sc2">
+        <g id="sun" transform="translate(650,110)"><circle r="38" fill="#F2B632" stroke="#C8860A" stroke-width="4"/><g id="rays" stroke="#F2B632" stroke-width="6" stroke-linecap="round"><path d="M0 -56V-72M0 56V72M-56 0H-72M56 0H72M40 -40L52 -52M-40 40L-52 52M40 40L52 52M-40 -40L-52 -52"/></g></g>
+        <path d="M270 360 Q400 500 530 360 Z" fill="#EADBB8" stroke="#5a3a14" stroke-width="5" stroke-linejoin="round"/>
+        <g id="bowlcubes" fill="#BFD97A" stroke="#2B3A1A" stroke-width="3"><rect x="330" y="372" width="34" height="26" rx="4"/><rect x="372" y="380" width="34" height="26" rx="4"/><rect x="414" y="372" width="34" height="26" rx="4"/><rect x="350" y="400" width="34" height="26" rx="4"/><rect x="396" y="406" width="34" height="26" rx="4"/><rect x="440" y="398" width="34" height="26" rx="4"/></g>
+        <g id="salt" fill="#fff" stroke="#9a8f80" stroke-width="2"></g>
+      </g>
+
+      <g class="sc" id="sc3">
+        <g><ellipse cx="170" cy="250" rx="70" ry="18" fill="#EADBB8" stroke="#5a3a14" stroke-width="4"/><path d="M110 248 Q170 190 230 248 Z" fill="#C8452D"/></g>
+        <g><ellipse cx="400" cy="200" rx="70" ry="18" fill="#EADBB8" stroke="#5a3a14" stroke-width="4"/><path d="M340 198 Q400 140 460 198 Z" fill="#E9A91A"/></g>
+        <g><ellipse cx="630" cy="250" rx="70" ry="18" fill="#EADBB8" stroke="#5a3a14" stroke-width="4"/><path d="M570 248 Q630 190 690 248 Z" fill="#8A5A2B"/></g>
+        <path d="M270 380 Q400 500 530 380 Z" fill="#EADBB8" stroke="#5a3a14" stroke-width="5" stroke-linejoin="round"/>
+        <ellipse id="mix" cx="400" cy="382" rx="128" ry="22" fill="#EADBB8"/>
+        <g id="spice"></g>
+      </g>
+
+      <g class="sc" id="sc4">
+        <path d="M530 346 H700" stroke="#2B1D14" stroke-width="16" stroke-linecap="round"/>
+        <path d="M250 340 H550 V380 Q550 410 520 410 H280 Q250 410 250 380 Z" fill="#2B1D14"/>
+        <ellipse cx="400" cy="340" rx="150" ry="28" fill="#3a2a1f" stroke="#2B1D14" stroke-width="4"/>
+        <ellipse cx="400" cy="342" rx="128" ry="21" fill="#E9A91A"/>
+        <g id="flame" style="transform-origin:400px 440px;transform-box:view-box"><path d="M300 440 Q310 410 320 440 Z M360 440 Q372 400 384 440 Z M416 440 Q428 400 440 440 Z M480 440 Q490 410 500 440 Z" fill="#F26A1B" stroke="#C8452D" stroke-width="3"/></g>
+        <g id="seeds" fill="#3a2a1a"></g>
+        <g id="leaves" fill="#3E7A2B" stroke="#1F4D3A" stroke-width="2"><ellipse rx="22" ry="8"/><ellipse rx="22" ry="8"/><ellipse rx="22" ry="8"/></g>
+      </g>
+
+      <g class="sc" id="sc5">
+        <rect id="jf" x="338" y="410" width="124" height="0" rx="14" fill="#B7381E"/>
+        <g id="jch" fill="#BFD97A" stroke="#2B3A1A" stroke-width="2"></g>
+        <rect x="330" y="212" width="140" height="210" rx="26" fill="none" stroke="#5a3a14" stroke-width="6"/>
+        <g id="lid"><rect x="322" y="172" width="156" height="38" rx="8" fill="#1F4D3A" stroke="#2B1D14" stroke-width="4"/></g>
+        <g id="lab" opacity="0"><rect x="352" y="290" width="96" height="60" rx="6" fill="#FFF4DC" stroke="#2B1D14" stroke-width="3"/><text x="400" y="316" text-anchor="middle" font-family="Georgia,serif" font-weight="700" font-size="15" fill="#1F4D3A">Mango</text><text x="400" y="336" text-anchor="middle" font-family="Georgia,serif" font-weight="700" font-size="15" fill="#C8452D">pickle</text></g>
+      </g>
+    </svg>
+  </div>
+</section>
+
+<section class="jars" id="jars">
+  <h2>Pick your jar</h2>
+  <p style="color:var(--soft);max-width:44ch;margin:0">Four ways to enjoy raw mango, each aged in the jar until the flavours settle.</p>
+  <div class="jgrid" id="jgrid"></div>
+</section>
+<div class="why">
+  <div><h3>Raw, sour mangoes</h3><p>We start with firm green mangoes, chosen for their tang.</p></div>
+  <div><h3>Sesame oil and sun</h3><p>Gingelly oil, mustard and a day in the sun, the traditional way.</p></div>
+  <div><h3>Made in small batches</h3><p>Every jar is packed by hand and left to mature before it reaches you.</p></div>
+</div>
+<section class="recipe">
+  <h2>What you need</h2>
+  <ul>
+    <li>1 kg raw green mangoes</li>
+    <li>3 tbsp salt and ½ tsp turmeric</li>
+    <li>3 tbsp Kashmiri chilli powder</li>
+    <li>1 tsp fenugreek powder and a pinch of asafoetida</li>
+    <li>1 tbsp mustard seeds</li>
+    <li>½ cup sesame (gingelly) oil and a sprig of curry leaves</li>
+  </ul>
+  <small>Amounts are a typical starting point. Adjust the salt and chilli to taste.</small>
+</section>
+
+<script>
+(function(){
+var steps=[
+["Pick raw mangoes","Choose firm, sour green mangoes. Wash them and dry them completely, because any water left on them can spoil the pickle."],
+["Cut into small pieces","Cut each mango, skin on, into bite-size pieces and discard the hard stone."],
+["Salt and rest","Toss the pieces with salt and turmeric and leave them for a day, in the sun if you can, so the water draws out."],
+["Mix the spices","Combine chilli powder, fenugreek powder and asafoetida into one fragrant mix."],
+["Temper in sesame oil","Heat the oil, let the mustard seeds pop, then add curry leaves for a few seconds."],
+["Mix, jar and wait","Stir the warm tempering through the mango and spices, pack it into a dry jar and let it mature for a few days."]];
+var $=function(i){return document.getElementById(i)},NS="http://www.w3.org/2000/svg";
+function mk(parent,tag,attrs){var e=document.createElementNS(NS,tag);for(var k in attrs)e.setAttribute(k,attrs[k]);parent.appendChild(e);return e}
+function cl(v,a,b){return Math.max(a,Math.min(b,v))}function lp(a,b,t){return a+(b-a)*t}function ez(t){return t<.5?2*t*t:1-Math.pow(-2*t+2,2)/2}
+function tr(id,x,y,r){$(id).setAttribute("transform","translate("+x+","+y+")"+(r?" rotate("+r+")":""))}
+var cubes=[],i;for(i=0;i<8;i++)cubes.push(mk($("cubes"),"rect",{x:290+(i%4)*58,y:i<4?376:346,width:44,height:28,rx:5,fill:"#BFD97A",stroke:"#2B3A1A","stroke-width":3,opacity:0}));
+var salt=[];for(i=0;i<12;i++)salt.push(mk($("salt"),"circle",{r:4,cx:330+i*13,cy:0}));
+var sp=[],cols=["#C8452D","#E9A91A","#8A5A2B"],src=[[170,235],[400,185],[630,235]];
+for(i=0;i<18;i++)sp.push(mk($("spice"),"circle",{r:5,fill:cols[i%3],stroke:"#2B1D14","stroke-width":1.5}));
+var sd=[];for(i=0;i<9;i++)sd.push(mk($("seeds"),"circle",{r:5}));
+var jc=[];for(i=0;i<7;i++)jc.push(mk($("jch"),"rect",{x:346+(i%3)*36,y:230+Math.floor(i/3)*52+(i%2)*10,width:30,height:24,rx:4,opacity:0}));
+var dots=$("dots"),db=[];for(i=0;i<6;i++){var d=document.createElement("i"),b=document.createElement("b");d.appendChild(b);dots.appendChild(d);db.push(b)}
+var upd=[
+function(p){for(var k=0;k<3;k++){var t=ez(cl((p-k*.22)/.5,0,1));tr("m"+k,340+k*60,lp(-80,346+(k===1?-12:0),t),(1-t)*(k-1)*18)}},
+function(p){var cut=cl((p-.1)/.8,0,1);$("cm").setAttribute("opacity",1-cl(cut*1.8,0,1));cubes.forEach(function(c,k){c.setAttribute("opacity",cut>k/8*.85+.06?1:0)});var ky=-130*(.5+.5*Math.cos(cl(p,0,1)*Math.PI*8));tr("knife",0,ky)},
+function(p){tr("sun",650,lp(150,110,ez(p)));$("rays").setAttribute("transform","rotate("+(p*180)+")");salt.forEach(function(s,k){var t=(p*3+k/12)%1;s.setAttribute("cy",120+t*250);s.setAttribute("opacity",p>.02&&t<.95?1:0)})},
+function(p){sp.forEach(function(s,k){var g=k%3,t=(p*2.2+Math.floor(k/3)/6)%1,x0=src[g][0],y0=src[g][1];s.setAttribute("cx",lp(x0,400,t));s.setAttribute("cy",lp(y0,382,t)-Math.sin(Math.PI*t)*60);s.setAttribute("opacity",p>.02&&p<.98?1:0)});var m=ez(p);$("mix").setAttribute("fill","rgb("+Math.round(lp(234,196,m))+","+Math.round(lp(219,90,m))+","+Math.round(lp(184,40,m))+")")},
+function(p){$("flame").style.transform="scaleY("+(.85+.15*Math.sin(p*60))+")";sd.forEach(function(s,k){var t=(p*3+k/9)%1,on=p>.15&&p<.75;s.setAttribute("cx",330+k*17);s.setAttribute("cy",330-Math.abs(Math.sin(t*Math.PI))*80);s.setAttribute("opacity",on?1:0)});var ls=$("leaves").children;for(var k=0;k<3;k++){var t=ez(cl((p-.6-k*.08)/.3,0,1));ls[k].setAttribute("cx",350+k*50);ls[k].setAttribute("cy",lp(150,338,t));ls[k].setAttribute("opacity",p>.6?1:0);ls[k].setAttribute("transform","rotate("+(k*40-30)+" "+(350+k*50)+" "+lp(150,338,t)+")")}},
+function(p){var f=ez(cl(p/.7,0,1)),h=196*f;$("jf").setAttribute("y",416-h);$("jf").setAttribute("height",h);jc.forEach(function(c,k){c.setAttribute("opacity",416-h<parseFloat(c.getAttribute("y"))-4?1:0)});var l=ez(cl((p-.7)/.2,0,1));tr("lid",0,lp(-90,0,l));$("lab").setAttribute("opacity",cl((p-.9)/.1,0,1))}
+];
+var track=$("track"),sc=document.querySelectorAll(".sc"),cur=-1,tk=0;
+function frame(){tk=0;var r=track.getBoundingClientRect(),total=cl(-r.top/(r.height-innerHeight),0,.9999)*6,idx=Math.floor(total),p=total-idx;
+if(idx!==cur){cur=idx;sc.forEach(function(s,k){s.classList.toggle("on",k===idx)});$("no").textContent="Step "+(idx+1)+" of 6";$("ti").textContent=steps[idx][0];$("de").textContent=steps[idx][1]}
+db.forEach(function(b,k){b.style.transform="scaleX("+(k<idx?1:k===idx?p:0)+")"});upd[idx](p)}
+function req(){if(!tk){tk=1;requestAnimationFrame(frame)}}
+addEventListener("scroll",req,{passive:true});addEventListener("resize",req);frame();
+})();
+</script>
+<footer class="f" id="join"><div class="fg">
+  <div><h2>Kadumanga</h2><p>Kerala mango pickle. Join the list to hear when the next batch is ready.</p>
+  <form id="sf"><input type="email" id="se" placeholder="you@example.com" aria-label="Email address" required><button type="submit">Join the list</button></form>
+  <p id="sm" aria-live="polite" style="margin:.8rem 0 0;color:#E9A91A"></p></div>
+  <ul><li><a href="#top">Home</a></li><li><a href="#track">How it’s made</a></li><li><a href="#jars">Our jars</a></li><li><a href="#join">Join the list</a></li></ul>
+</div><p class="legal">© 2026 Kadumanga. Made in small batches.</p></footer>
+<script>
+(function(){
+var J=[["Classic raw mango","Sharp, spicy and oily in all the right ways.","#B7381E"],["Garlic mango","Whole garlic cloves for a deep, savoury punch.","#8A3A1A"],["Sweet jaggery mango","Tangy mango softened with jaggery.","#C98A12"],["Green chilli mango","Bright green chilli heat with fresh mango.","#4F7A2B"]];
+var g=document.getElementById("jgrid");
+J.forEach(function(j,i){var a=document.createElement("article");a.className="jc";a.style.transitionDelay=i*.12+"s";
+a.innerHTML='<svg viewBox="0 0 140 190" aria-hidden="true"><rect x="20" y="40" width="100" height="136" rx="24" fill="'+j[2]+'" stroke="#2B1D14" stroke-width="4"/><rect x="14" y="18" width="112" height="28" rx="7" fill="#1F4D3A" stroke="#2B1D14" stroke-width="4"/><rect x="32" y="84" width="76" height="62" rx="6" fill="#FFF4DC" stroke="#2B1D14" stroke-width="3"/><text x="70" y="110" text-anchor="middle" font-family="Georgia,serif" font-weight="700" font-size="12" fill="#1F4D3A">Kadumanga</text><text x="70" y="130" text-anchor="middle" font-family="Georgia,serif" font-size="10" fill="#C8452D">mango pickle</text></svg><h3>'+j[0]+'</h3><p>'+j[1]+'</p>';g.appendChild(a)});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.2});
+g.querySelectorAll(".jc").forEach(function(c){io.observe(c)});
+document.getElementById("sf").addEventListener("submit",function(e){e.preventDefault();document.getElementById("sm").textContent="Thank you! We’ll write to "+document.getElementById("se").value.trim()+" when the next batch is ready.";this.reset()});
+})();
+</script>
+</body>
+</html>
